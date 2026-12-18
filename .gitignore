@@ -1,0 +1,31 @@
+
+# Go binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries and coverage
+*.test
+*.out
+coverage.txt
+coverage.html
+
+# Go workspace files (optional)
+go.work
+go.work.sum
+
+# IDE - VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# OS-generated files
+Thumbs.db
+.DS_Store
+
+# Environment files and secrets
+.env
+.env.*
